@@ -1,0 +1,7 @@
+# Keil build products
+/Project/Objects/
+/Project/Listings/
+
+# Local Keil settings
+*.uvguix.*
+*.uvoptx
